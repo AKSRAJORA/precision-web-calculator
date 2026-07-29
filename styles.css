@@ -1,0 +1,167 @@
+:root {
+  --bg-color: #0f172a;
+  --card-bg: #1e293b;
+  --display-bg: #0f172a;
+  --btn-default: #334155;
+  --btn-default-hover: #475569;
+  --btn-operator: #2563eb;
+  --btn-operator-hover: #3b82f6;
+  --btn-action: #d97706;
+  --btn-action-hover: #f59e0b;
+  --btn-danger: #dc2626;
+  --btn-danger-hover: #ef4444;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --accent: #38bdf8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  user-select: none;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.calculator-card {
+  background-color: var(--card-bg);
+  width: 100%;
+  max-width: 380px;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.display-container {
+  background-color: var(--display-bg);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 20px;
+  text-align: right;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  position: relative;
+}
+
+.indicators {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+  min-height: 18px;
+}
+
+.memory-badge {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  background-color: rgba(56, 189, 248, 0.15);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.memory-badge.active {
+  opacity: 1;
+}
+
+.expression-display {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  min-height: 24px;
+  word-break: break-all;
+  margin-top: 4px;
+}
+
+.main-display {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-top: 4px;
+  word-break: break-all;
+  letter-spacing: -0.5px;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  background-color: var(--btn-default);
+  color: var(--text-main);
+  border: none;
+  border-radius: 12px;
+  height: 56px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+}
+
+.btn:hover {
+  background-color: var(--btn-default-hover);
+  transform: translateY(-1px);
+}
+
+.btn:active, .btn.pressed {
+  transform: translateY(1px) scale(0.97);
+  opacity: 0.9;
+}
+
+.btn-mem {
+  font-size: 0.85rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--accent);
+}
+
+.btn-mem:hover {
+  background-color: rgba(56, 189, 248, 0.15);
+}
+
+.btn-op {
+  background-color: var(--btn-operator);
+}
+
+.btn-op:hover {
+  background-color: var(--btn-operator-hover);
+}
+
+.btn-action {
+  background-color: var(--btn-action);
+}
+
+.btn-action:hover {
+  background-color: var(--btn-action-hover);
+}
+
+.btn-clear {
+  background-color: var(--btn-danger);
+}
+
+.btn-clear:hover {
+  background-color: var(--btn-danger-hover);
+}
+
+.shortcut-hint {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
