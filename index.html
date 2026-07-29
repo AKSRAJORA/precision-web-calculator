@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Precision Web Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="calculator-card">
+    <div class="display-container">
+      <div class="indicators">
+        <span id="mem-badge" class="memory-badge">M</span>
+        <span id="status-badge">DEG</span>
+      </div>
+      <div id="expr-display" class="expression-display"></div>
+      <div id="main-display" class="main-display">0</div>
+    </div>
+
+    <div class="keypad">
+      <!-- Memory Row -->
+      <button class="btn btn-mem" data-action="mc">MC</button>
+      <button class="btn btn-mem" data-action="mr">MR</button>
+      <button class="btn btn-mem" data-action="m-plus">M+</button>
+      <button class="btn btn-mem" data-action="m-minus">M-</button>
+
+      <!-- Clear & Utilities -->
+      <button class="btn btn-clear" data-action="clear" data-key="Escape">AC</button>
+      <button class="btn" data-action="backspace" data-key="Backspace">⌫</button>
+      <button class="btn" data-action="percent" data-key="%">%</button>
+      <button class="btn btn-op" data-action="op" data-val="/" data-key="/">÷</button>
+
+      <!-- Numeric Keypad & Operators -->
+      <button class="btn" data-val="7" data-key="7">7</button>
+      <button class="btn" data-val="8" data-key="8">8</button>
+      <button class="btn" data-val="9" data-key="9">9</button>
+      <button class="btn btn-op" data-action="op" data-val="*" data-key="*">×</button>
+
+      <button class="btn" data-val="4" data-key="4">4</button>
+      <button class="btn" data-val="5" data-key="5">5</button>
+      <button class="btn" data-val="6" data-key="6">6</button>
+      <button class="btn btn-op" data-action="op" data-val="-" data-key="-">-</button>
+
+      <button class="btn" data-val="1" data-key="1">1</button>
+      <button class="btn" data-val="2" data-key="2">2</button>
+      <button class="btn" data-val="3" data-key="3">3</button>
+      <button class="btn btn-op" data-action="op" data-val="+" data-key="+">+</button>
+
+      <button class="btn" data-action="negate">±</button>
+      <button class="btn" data-val="0" data-key="0">0</button>
+      <button class="btn" data-val="." data-key=".">.</button>
+      <button class="btn btn-action" data-action="equals" data-key="Enter">=</button>
+    </div>
+
+    <div class="shortcut-hint">
+      Keyboard hotkeys enabled (0-9, +, -, *, /, Enter, Backspace, Esc)
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
